@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<script>document.documentElement.className += " js";</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>epigraph</title>
 <meta name="description" content="epigraph">
@@ -11,168 +10,51 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<a class="skip-link" href="#main">跳到主要内容</a>
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="index.html">
-      <span class="brand-mark" aria-hidden="true"></span>
-      epigraph
-    </a>
-    <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav">
-      <span></span><span></span>
-    </button>
-    <nav class="nav" id="site-nav">
-      <a href="diary.html">Diary</a>
-      <a href="notes.html">Lecture Notes</a>
-      <a href="#about">关于</a>
-      <a href="#contact">联系</a>
-    </nav>
-  </div>
+<header class="page-header">
+  <h1 class="project-name"><a href="index.html">epigraph</a></h1>
+  <p class="project-tagline">Notes, diary, and course reviews</p>
+  <nav class="site-nav">
+    <a href="index.html" class="active">Home</a>
+    <a href="notes.html">Lecture Notes</a>
+    <a href="diary.html">Diary</a>
+    <a href="reviews.html">Course Reviews</a>
+  </nav>
 </header>
 
-<main id="main">
+<main class="main-content">
 
-  <!-- 首屏 -->
-  <section class="hero">
-    <div class="wrap">
-      <div class="hero-grid">
-        <div class="reveal">
-          <p class="eyebrow">
-            北京大学 <span class="dot"></span> 药学 · 基础数学
-          </p>
-          <h1>epigraph</h1>
+  <h2>About</h2>
+  <p>To be written.</p>
+  <p>
+    <strong>School:</strong> Peking University<br>
+    <strong>Major:</strong> Pharmacy (major) · Pure Mathematics (dual degree)<br>
+    <strong>Seminar:</strong> Zhanjiang No.1 High School
+  </p>
 
-          <!-- ↓↓↓ 待写：首屏自我介绍 ↓↓↓ -->
-          <p class="placeholder">这里写两三句话：你是谁，这个站点放什么。</p>
-          <!-- ↑↑↑ 写完把 class="placeholder" 去掉，换成普通段落 ↑↑↑ -->
+  <h2>Now</h2>
+  <ul>
+    <li><strong>Courses:</strong> Mathematical Analysis III, Algebra I (Honors), Real Analysis</li>
+    <li><strong>Seminar:</strong> Zhanjiang No.1 High School · Grade 12 / Grade 11</li>
+  </ul>
 
-          <div class="hero-links">
-            <a class="link-arrow" href="notes.html">
-              Lecture Notes
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <a class="link-arrow" href="diary.html">
-              Diary
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-          </div>
-        </div>
+  <h2>Sections</h2>
+  <ul>
+    <li><a href="notes.html">Lecture Notes</a></li>
+    <li><a href="diary.html">Diary</a></li>
+    <li><a href="reviews.html">Course Reviews</a></li>
+  </ul>
 
-        <aside class="now-card reveal" aria-label="近况">
-          <div class="now-label">
-            <span>现在 / Now</span>
-            <span>2026.12</span>
-          </div>
-          <ul class="now-list">
-            <li>
-              <span class="k">课程</span>
-              <span class="v">数学分析 III · 代数学 I · 实变函数</span>
-            </li>
-            <li>
-              <span class="k">讨论班</span>
-              <span class="v">湛江一中 · 高三 / 高二</span>
-            </li>
-          </ul>
-        </aside>
-      </div>
-    </div>
-  </section>
+  <h2>Contact</h2>
+  <p>
+    Email: <a href="mailto:epigraph@stu.pku.edu.cn">epigraph@stu.pku.edu.cn</a><br>
+    GitHub: <a href="https://github.com/epigraph05">github.com/epigraph05</a>
+  </p>
 
-  <!-- 两个栏目 -->
-  <section class="section" id="sections">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="section-num">01</span>
-        <h2 class="section-title">两个栏目</h2>
-      </div>
-
-      <div class="entry-grid">
-        <a class="entry-card reveal" href="notes.html">
-          <span class="entry-num">01</span>
-          <h3 class="entry-title">Lecture Notes</h3>
-          <p class="entry-sub">讲义与课堂笔记</p>
-          <span class="entry-meta">
-            9 门课 <span class="dot"></span> 3 个讨论班
-            <svg width="17" height="17" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </a>
-
-        <a class="entry-card reveal" href="diary.html">
-          <span class="entry-num">02</span>
-          <h3 class="entry-title">Diary</h3>
-          <p class="entry-sub">日记</p>
-          <span class="entry-meta">
-            0 篇
-            <svg width="17" height="17" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 关于 -->
-  <section class="section" id="about">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="section-num">02</span>
-        <h2 class="section-title">关于我</h2>
-      </div>
-
-      <div class="about-grid">
-        <!-- ↓↓↓ 待写：关于我 ↓↓↓ -->
-        <div class="about-body reveal">
-          <p class="placeholder">这里写「关于我」：经历、为什么做这个站，一两段或几段都行。</p>
-        </div>
-        <!-- ↑↑↑ 每一段用一个 &lt;p&gt;…&lt;/p&gt; 包起来 ↑↑↑ -->
-
-        <aside class="about-aside reveal">
-          <h3>基本</h3>
-          <dl class="fact-list">
-            <div>
-              <dt>学校</dt>
-              <dd>北京大学</dd>
-            </div>
-            <div>
-              <dt>专业</dt>
-              <dd>药学（主修） · 基础数学（双学位）</dd>
-            </div>
-            <div>
-              <dt>讨论班</dt>
-              <dd>湛江一中</dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
-    </div>
-  </section>
-
-  <!-- 联系 -->
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <h2 class="contact-lead reveal">联系</h2>
-      <div class="contact-links reveal">
-        <a class="contact-link" href="mailto:epigraph@stu.pku.edu.cn">
-          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.6" y="3.2" width="12.8" height="9.6" rx="1.6" stroke="currentColor" stroke-width="1.3"/><path d="M1.9 4.2l6.1 4.4 6.1-4.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
-          epigraph@stu.pku.edu.cn
-        </a>
-        <a class="contact-link" href="https://github.com/epigraph05" target="_blank" rel="noopener">
-          <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2.01-.27c.68 0 1.36.09 2.01.27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-          GitHub
-        </a>
-      </div>
-    </div>
-  </section>
-
+  <footer class="site-footer">
+    <p>© epigraph · Hosted on <a href="https://pages.github.com">GitHub Pages</a>.</p>
+  </footer>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <span>© <span id="year">2026</span> epigraph · 北京大学</span>
-    <span>托管于 <a href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages</a></span>
-  </div>
-</footer>
-
-<script src="assets/main.js" defer></script>
 </body>
 </html>

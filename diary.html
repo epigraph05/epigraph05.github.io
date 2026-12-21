@@ -1,81 +1,35 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<script>document.documentElement.className += " js";</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Diary · epigraph</title>
 <meta name="description" content="epigraph · Diary">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Diary · epigraph">
-<meta property="og:description" content="epigraph · Diary">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<a class="skip-link" href="#main">跳到主要内容</a>
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="index.html">
-      <span class="brand-mark" aria-hidden="true"></span>
-      epigraph
-    </a>
-    <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav">
-      <span></span><span></span>
-    </button>
-    <nav class="nav" id="site-nav">
-      <a href="diary.html" class="is-active">Diary</a>
-      <a href="notes.html">Lecture Notes</a>
-      <a href="index.html#about">关于</a>
-      <a href="index.html#contact">联系</a>
-    </nav>
-  </div>
+<header class="page-header">
+  <h1 class="project-name"><a href="index.html">epigraph</a></h1>
+  <p class="project-tagline">Notes, diary, and course reviews</p>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="notes.html">Lecture Notes</a>
+    <a href="diary.html" class="active">Diary</a>
+    <a href="reviews.html">Course Reviews</a>
+  </nav>
 </header>
 
-<main id="main">
-  <section class="page-hero">
-    <div class="wrap">
-      <h1>Diary</h1>
-      <p class="cn">日记</p>
-    </div>
-  </section>
+<main class="main-content">
 
-  <div class="wrap page-body">
+  <h2>Diary</h2>
+  <p>No entries yet.</p>
 
-    <!-- 有内容时用这个结构，把下面整块复制进 .diary-list：
-
-    <div class="diary-list">
-      <details class="diary-item">
-        <summary>
-          <time class="diary-date" datetime="2026-12-05">2026 · 12 · 05</time>
-          <span class="diary-title">标题写在这里</span>
-          <svg class="diary-caret" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </summary>
-        <div class="diary-body">
-          <p>正文第一段。</p>
-          <p>正文第二段。</p>
-        </div>
-      </details>
-    </div>
-
-    -->
-
-    <section class="empty-state reveal">
-      <p class="empty-kicker">No entries yet</p>
-      <h2 class="empty-title">这里还没有内容。</h2>
-    </section>
-
-  </div>
+  <footer class="site-footer">
+    <p>© epigraph · Hosted on <a href="https://pages.github.com">GitHub Pages</a>.</p>
+  </footer>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <span>© <span id="year">2026</span> epigraph · 北京大学</span>
-    <span><a href="index.html">回到首页</a></span>
-  </div>
-</footer>
-
-<script src="assets/main.js" defer></script>
 </body>
 </html>
